@@ -82,7 +82,7 @@ void maxAboveDiagonal(int N, int a[N][N], int *max, int *row, int *col) {
             if (a[i][j] > *max) {
                 *max = a[i][j];
                 *row = i;
-                *col = j;
+                *col = j; 
             }
         }
     }
